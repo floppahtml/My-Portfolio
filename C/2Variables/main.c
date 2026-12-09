@@ -42,7 +42,7 @@ int main(){
     char symbol = '!';
     char currency = '$';
     printf("Your grade is %c\n", grade);
-    printf("FUCK%c\n", symbol);
+    printf("baller%c\n", symbol);
     printf("You are paying in %c", currency);
 
     printf("\n");

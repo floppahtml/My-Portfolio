@@ -1,13 +1,13 @@
 #include <stdio.h>
 
 int main(){
-    // kill yourself >:(
+    // comment test
 
-    /*MORE SHIT
-    FUCK YOU BITCH
-    weird its kinda like JavaScript*/
+    /*
+    weird its kinda like JavaScript
+    did bro know?*/
     printf("Hello World\n");
-    printf("Fuck you");
+    printf("nah get out of my house");
 
         return 0;
 }

@@ -6,7 +6,7 @@ printf("\n");
     printf("bool\n");
 
     printf("\n");
-    //bool boolean true false shit
+    //bool boolean true false
     bool isOnline = false;
 
     if(isOnline){
