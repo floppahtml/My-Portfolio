@@ -26,7 +26,7 @@ int main(){
     printf("%d\n", age);
     printf("%.2f\n", gpa);
     printf("%c\n", grade);
-    //that keeps the god damn terminal text and printf text separate by a line
+    //that keeps the terminal text and printf text separate by a line on linux
     printf("\n");
     return 0;
 }
