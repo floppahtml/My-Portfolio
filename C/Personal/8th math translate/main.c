@@ -111,7 +111,7 @@ int main(){
                 case 1:
                     printf("Enter P ");
                     scanf("%f", &p);
-                    printf("Enter bewb ");
+                    printf("Enter b ");
                     scanf("%f", &b);
                     printf("Enter B ");
                     scanf("%f", &bu);
