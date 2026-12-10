@@ -15,18 +15,7 @@ int main(){
     else{
         printf("Hello %s", name);
     }
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
+        
     /*bool isStudent = true;
 
     if(isStudent){
