@@ -5,7 +5,7 @@ int main(){
 	int x;
 	int y;
 	int z;
-	char func = '\0';
+	int func = 0;
 	printf("Enter in first number: ");
 	scanf("%d", &x);
 	
@@ -14,26 +14,26 @@ int main(){
 	
 	printf("add, subtract, multiply, or divide?\n\n");
 	
-	printf("A) Add\n");
-	printf("S) Subtract\n");
-	printf("M) Multiply\n");
-	printf("D) Divide\n");
+	printf("1) Add\n");
+	printf("2) Subtract\n");
+	printf("3) Multiply\n");
+	printf("4) Divide\n");
 
     scanf(" %c", &func);
 
-    if(func == 'a' || func == 'A'){
+    if(func = 1){
         z = x + y;
         printf("%d", z);
     }
-    else if(func == 's' || func == 'S'){
+    else if(func == 2){
         z = x - y;
         printf("%d", z);
     }
-    else if(func == 'm' || func == 'M'){
+    else if(func == 3){
         z = x * y;
         printf("%d", z);
     }
-    else if(func == 'd' || func == 'D'){
+    else if(func == 4){
         z = x / y;
         printf("%d", z);
     }
