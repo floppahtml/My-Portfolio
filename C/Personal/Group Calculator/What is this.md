@@ -1,0 +1,1 @@
+This calculates Combinations (for example "If i have 5 items how many groups of 3 can i make where the order doesn't matter") and Permutations () because my samsung highlight has a calculator and it can do that and i think its neat. I can't do native factorials so...idk ill just put the formulas here and go figure out how to make a function "factorial" so yknow
