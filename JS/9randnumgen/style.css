@@ -1,0 +1,26 @@
+body{
+    background-color: black;
+    color: lime;
+    font-family: verdana;
+    text-align: center;
+}
+
+#roll{
+    background-color: lime;
+    color: black;
+    font-size: 3em;
+    padding: 5px 25px;
+    border-radius: 5px;
+    border: 2px solid white;
+}
+
+#roll:hover{
+    cursor: pointer;
+    background-color: black;
+    color: lime;
+    transition: background-color 0.50s, color .50s; 
+}
+
+#rollans{
+    font-size: 3em;
+}

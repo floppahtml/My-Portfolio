@@ -1,0 +1,34 @@
+body{
+    background-color: black;
+    color: lime;
+    margin: 0;
+}
+
+label{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: Helvetica;
+}
+
+#container {
+    display: flex;
+    justify-content: center;
+    column-gap: .2em;
+}
+
+#container button{
+    background-color: lime;
+    color: black;
+    border:2px solid rgb(167, 255, 167);
+    border-radius: 4px;
+    font-size: 1.5em;
+    padding: 10px 15px;
+}
+
+#container button:hover{
+    background-color: black;
+    color: lime;
+    cursor: pointer;
+    transition: background-color 0.50s; 
+}

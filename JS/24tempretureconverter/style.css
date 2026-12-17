@@ -1,0 +1,50 @@
+body{
+    background-color: black;
+    color: lime;
+}
+
+form{
+    background-color: darkgreen;
+    text-align: center;
+    max-width:350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 5px, 5px 5px lime;
+}
+
+#text{
+    width: 50%;
+    text-align: center;
+    font-size:2em;
+    border: 2px solid lime;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+label{
+    font-size: 1.5em;
+    font-weight:bold;
+}
+
+button{
+    margin-top: 15px;
+    background-color: lime;
+    font-size: 1.5em;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: darkgreen;
+    cursor:pointer;
+}
+
+button:hover{
+    background-color: hsl(120, 100%, 30%);
+    color: hsl(120, 100%, 60%);
+    transition: background-color .50s, color .50s;
+}
+
+#result{
+    font-size: 1.75em;
+    font-weight: bold;
+}
